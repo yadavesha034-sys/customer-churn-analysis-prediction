@@ -17,19 +17,24 @@ Tools and Technologies
 Project Structure
 
 Customer-Churn-Analysis-and-Prediction/
+
 │
 ├── dataset/
 │   └── customer_churn.csv
+
 │
 ├── python/
 │   └── Customer_churn_Analysis.ipynb
+
 │
 ├── sql/
 │   └── customer_churn_analysis.sql
+
 │
 ├── powerbi/
 │   ├── Customer-churn-analysis.pbix
 │   └── Powerbi.png
+
 │
 └── README.md
 
